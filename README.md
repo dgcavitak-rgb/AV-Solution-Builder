@@ -1,5 +1,10 @@
-# AV Solution Builder: 3D viewer
+# AV Solution Builder
 
-View-only page. It opens an AV project in 3D from the "Open in 3D" button in a project PDF.
+Plan an AV system and present it in 3D.
 
-The project is carried inside the link, so no project data is stored in this repository.
+| Page | Address | Use |
+|---|---|---|
+| App | https://dgcavitak-rgb.github.io/AV-Solution-Builder/ | Make and edit projects, export the PDF |
+| 3D view | https://dgcavitak-rgb.github.io/AV-Solution-Builder/view/ | Opens a project from the "Open in 3D" button in its PDF. View only |
+
+Projects are saved in the browser that made them. A 3D link carries its project inside the link. No project data is stored in this repository.
